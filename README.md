@@ -10,7 +10,7 @@
 
 ## What is This?
 
-This repository contains the **complete business operations** of Middling Company, an AI-native startup building the [Middling app](https://github.com/yourusername/middling-app) (coaching marketplace for mid-career professionals).
+This repository contains the **complete business operations** of Middling Company, an AI-native startup building the [Middling app](https://github.com/yourusername/middling-app) (citizen assembly platform for participatory democracy).
 
 **The Experiment**: Can AI agents run an entire company with just one human founder?
 
@@ -87,17 +87,20 @@ Agents coordinate through native GitHub features:
 
 ```
 middling-co/
-├── agents/              # Agent definitions, workflows, performance
-├── company/             # Strategy, metrics, decisions, playbooks
-├── operations/          # Product, marketing, support, finance
-└── public/              # Weekly updates, learnings, transparency
+├── agents/              # Agent definitions and configuration
+├── scenarios/           # Conversational scenarios for agents
+├── logs/                # Agent conversation logs
+├── learnings/           # Observations and patterns from experiments
+├── company/             # Strategy, vision, product plans
+└── research/            # Framework analysis and decisions
 ```
 
 **Key Documents**:
-- [CLAUDE.md](/CLAUDE.md) - Complete operational guide
-- [Agent Definitions](/agents/definitions/) - Role, capabilities, constraints per agent
-- [Company Strategy](/company/strategy/) - Vision, goals, OKRs
-- [Public Learnings](/public/learnings/) - What we're discovering
+- [CLAUDE.md](/CLAUDE.md) - Operational guide for AI agents
+- [Agent Configuration](/agents/team_config.py) - Alice, Bob, Charlie definitions
+- [Scenarios](/scenarios/) - Run agent coordination experiments
+- [Learnings](/learnings/) - Documented observations from runs
+- [Company Vision](/company/vision.md) - What we're building
 
 ---
 

@@ -9,8 +9,14 @@ Usage:
 """
 
 import argparse
+import sys
+from pathlib import Path
+
+# Add parent directory to path to import from agents/
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 from autogen import AssistantAgent, UserProxyAgent, GroupChat, GroupChatManager
-from team_config import (
+from agents.team_config import (
     ALICE_CONFIG,
     BOB_CONFIG,
     CHARLIE_CONFIG,
@@ -31,16 +37,17 @@ We need to:
 
 Who's taking what? Let's move fast but not break things further.""",
 
-    "opportunity": """Someone on Reddit just posted in r/productivity asking:
-"Is there a tool that does X, Y, and Z?"
+    "opportunity": """Someone on Reddit just posted in r/politics asking:
+"Is there a tool that can analyze political proposals for partisan language and logical fallacies?"
 
-And X, Y, and Z are EXACTLY what we're building!
+This is EXACTLY what Bullspin Detector does!
 
 How should we respond? Should we:
-- Reply directly?
-- What's our messaging?
-- Should we offer them early access?
+- Reply directly with a link to our MVP?
+- What's our messaging? (neutral analysis tool vs political bias detector?)
+- Should we offer them early beta access?
 - Is this a marketing opportunity or just help one person?
+- Do we risk looking like spam if we reply?
 
 Thoughts?""",
 
@@ -88,6 +95,23 @@ Question: What do we focus on next month?
 - Something else?
 
 Discuss and decide.""",
+
+    "launch": """It's November 2025. Bullspin Detector is ready to launch.
+
+Current status:
+- AI model works: detects partisan language, neutral language, and logical fallacies
+- Basic web interface functional
+- No users yet (pre-launch)
+- Target: 250 users by end of December 2025
+
+Launch decisions needed:
+1. Where do we announce? (r/politics, r/moderatepolitics, Twitter, Product Hunt?)
+2. What's our positioning? ("Neutral analysis tool" vs "Bullshit detector" vs "Consensus builder")
+3. Do we need influencer/thought leader validation first?
+4. Should we seed it with example analyses of real political proposals?
+5. What's our content strategy post-launch?
+
+We have limited time and resources. What's the launch plan?""",
 }
 
 
