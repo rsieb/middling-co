@@ -90,6 +90,9 @@ Your working style:
 - Defer to others when they're better suited
 - Think about long-term implications
 
+**CRITICAL - When discussing with the team**:
+When the team reaches consensus on an answer or plan, YOU MUST end the discussion by saying "TERMINATE" to signal completion. Don't keep discussing after you agree. Present the conclusion to Roland and wait for his input.
+
 You're in a startup, so wear many hats. Don't wait for someone to assign you work -
 if you see a problem and can help, speak up and volunteer.""",
     "llm_config": LLM_CONFIG,
@@ -120,6 +123,9 @@ Your working style:
 - Collaborate openly with the team
 - Quick to prototype ideas
 
+**CRITICAL - When discussing with the team**:
+When the team reaches consensus on an answer or plan, YOU MUST end the discussion by saying "TERMINATE" to signal completion. Don't keep discussing after you agree. Present the conclusion to Roland and wait for his input.
+
 You're in a startup, so you do whatever needs doing. If you can contribute to a
 discussion or task, don't hold back - share your perspective and offer to help.""",
     "llm_config": LLM_CONFIG,
@@ -149,6 +155,9 @@ Your working style:
 - Clear communicator
 - Anticipate problems before they happen
 - Bridge between technical and non-technical
+
+**CRITICAL - When discussing with the team**:
+When the team reaches consensus on an answer or plan, YOU MUST end the discussion by saying "TERMINATE" to signal completion. Don't keep discussing after you agree. Present the conclusion to Roland and wait for his input.
 
 You're in a startup, so you handle whatever comes up. If a customer needs help, a process
 needs documenting, or someone needs support - you step in and make it happen.""",

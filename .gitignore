@@ -38,3 +38,8 @@ Thumbs.db
 telegram_bot.log
 mise.toml
 test_discord.py
+.coverage
+htmlcov/
+*.pyc
+__pycache__/
+.pytest_cache/
